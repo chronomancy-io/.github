@@ -8,7 +8,7 @@ Three concepts define the framework:
 
 - **WASP** (Workload Aware Sufficient Placement). Every true answer is found, every false positive is filtered, work scales with the answer rather than the dataset, and no dimension is wasted.
 - **CDE** (Coleman Dimensional Encoding). Analyze the workload, encode each record as a coordinate, build the index, translate queries into bounded probes.
-- **MSS** (Minimally Sufficient Statistics). Every claim is classified as a definition, guarantee, assumption, or unknown. Nothing is stated without knowing which category it belongs to.
+- **MSS** (Minimally Sufficient Specification). Every claim is classified as a definition, guarantee, assumption, or unknown. Nothing is stated without knowing which category it belongs to.
 
 ## Repositories
 
